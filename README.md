@@ -1,6 +1,6 @@
 # CDULSF
 
-Programa para Windows do RPG **Cortes de Uma Lâmina Sem Fio**: fichas, mesas, dados e mapa.
+Programa para Windows e aplicativo para tablet Android do RPG **Cortes de Uma Lâmina Sem Fio**: fichas, mesas, dados e mapa.
 
 ## Baixar
 
@@ -8,6 +8,8 @@ Programa para Windows do RPG **Cortes de Uma Lâmina Sem Fio**: fichas, mesas, d
 
 O Windows pode avisar que não conhece o programa, porque ele não tem assinatura digital paga. Se você baixou por esta página, clique em **Mais informações** e depois em **Executar assim mesmo**.
 
-Depois de instalado, o programa avisa quando sair versão nova.
+No tablet Android, baixe o arquivo `CDULSF-Tablet` que termina em `.apk`, abra e permita a instalação. Depois, cole o convite do Mestre. O tablet não avisa quando sai versão nova: baixe de novo por aqui.
 
-O Livro de Regras não vem junto.
+Depois de instalado no PC, o programa avisa quando sair versão nova.
+
+O Livro de Regras já vem junto.
